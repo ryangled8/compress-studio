@@ -34,6 +34,7 @@ const PRESET_COPY = {
     compress:  ["Compress",      "Smaller file, same format and size"],
     webp:      ["WebP",          "Best all-rounder for websites"],
     avif:      ["AVIF",          "Smallest files, newer browsers"],
+    jpg:       ["JPG",           "Full size, opens anywhere"],
     social:    ["Social",        "1080px JPEG, ready to post"],
     thumbnail: ["Thumbnail",     "Small 400px preview image"],
     half:      ["Half size",     "50% of the original width"],

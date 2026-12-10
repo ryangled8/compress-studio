@@ -30,6 +30,13 @@ export default {
     quality: 50,
   },
 
+  jpg: {
+    label: "Convert to JPG — full size, opens anywhere",
+    keepOriginalDimensions: true,
+    format: "jpeg",
+    quality: 85,
+  },
+
   social: {
     label: "Optimised for social media — 1080px wide JPEG",
     width: 1080,

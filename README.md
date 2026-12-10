@@ -319,6 +319,7 @@ Output:
 | `compress`  | original        | inherit | 80      | Compress in place, keep format        |
 | `webp`      | original        | WebP    | 80      | Web images, great compression         |
 | `avif`      | original        | AVIF    | 50      | Best compression, modern browsers     |
+| `jpg`       | original        | JPEG    | 85      | Full-size JPG that opens anywhere     |
 | `social`    | 1080px          | JPEG    | 85      | Social media posts                    |
 | `thumbnail` | 400px           | JPEG    | 80      | Thumbnails and previews               |
 | `half`      | 50% of source   | inherit | 80      | Half source width                     |
