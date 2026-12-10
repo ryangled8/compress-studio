@@ -285,7 +285,9 @@ Compress or convert images using [sharp](https://sharp.pixelplumbing.com/) (libv
 
 Reads JPEG, PNG, WebP, AVIF, TIFF (`.tif` / `.tiff`) and BMP. TIFFs kept as TIFF (`compress`, `half`, `third`, `quart`) are saved losslessly with Deflate compression, keeping their bit depth (8 or 16-bit), colour space (RGB, greyscale or CMYK) and colour profile.
 
-There's no limit on image size. WebP can't store images wider or taller than 16,383 px (AVIF: 16,384 px), so bigger images are scaled down to fit when converting to those formats.
+There's no limit on image size. WebP can't store images wider or taller than 16,383 px (AVIF: 16,384 px), so bigger images are scaled down to fit when converting to those formats. Very detailed photos near that size can still fail to encode as WebP; the app then retries at 85% of the width until it works (a 16,383 px photo typically ends up around 14,000 px).
+
+Some apps save TIFFs with a stray extra block after the image, which the image library can't read ("TIFF directory is missing required ImageLength"). The app then reads from an instant APFS clone of the file with that block removed. The original is never changed.
 
 ```bash
 gc img <input> <preset>
