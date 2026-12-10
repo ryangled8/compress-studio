@@ -8,7 +8,7 @@ You need:
 
 - **A Mac with Apple silicon** (M1 or newer). To check, open the Apple menu  → **About This Mac** and look for **Chip: Apple M…**
 - **macOS 12 Monterey or newer**
-- The file **Compress Studio-1.0.0-arm64.dmg**, which you'll have been sent
+- The latest **Compress Studio-…-arm64.dmg** file, which you'll have been sent (the number in the name is the version)
 
 ## 1. Install the app
 
