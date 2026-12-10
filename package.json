@@ -1,6 +1,6 @@
 {
   "name": "gifcompress",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Compress images, videos and GIFs: a Mac app and the gc CLI, built on FFmpeg and sharp",
   "productName": "Compress Studio",
   "type": "module",
