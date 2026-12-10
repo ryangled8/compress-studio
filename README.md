@@ -283,6 +283,8 @@ gc vid batch compress --all
 
 Compress or convert images using [sharp](https://sharp.pixelplumbing.com/) (libvips + mozjpeg).
 
+Reads JPEG, PNG, WebP, AVIF, TIFF (`.tif` / `.tiff`) and BMP. TIFFs kept as TIFF (`compress`, `half`, `third`, `quart`) are saved losslessly with Deflate compression, keeping their bit depth (8 or 16-bit), colour space (RGB, greyscale or CMYK) and colour profile.
+
 ```bash
 gc img <input> <preset>
 ```

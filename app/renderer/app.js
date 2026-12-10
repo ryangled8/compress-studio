@@ -404,7 +404,7 @@ function fieldDefs() {
     return [
       width,
       { key: "quality", label: "Quality", type: "range", min: 1, max: 100, value: p.quality,
-        help: "Lower = smaller file. 75–85 looks great for most photos. PNG ignores this." },
+        help: "Lower = smaller file. 75–85 looks great for most photos. PNG and TIFF ignore this." },
       { key: "format", label: "Format", type: "select",
         options: [["", `Preset default (${p.format ? FORMAT_NAMES[p.format] : "same as original"})`], ["jpg", "JPEG"], ["png", "PNG"], ["webp", "WebP"], ["avif", "AVIF"]],
         help: "WebP and AVIF are smallest. JPEG works everywhere. PNG is lossless (bigger)." },
